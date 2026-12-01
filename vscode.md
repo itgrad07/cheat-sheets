@@ -22,6 +22,8 @@ Install the following extensions:
 {
   "editor.formatOnSave": true,
   "files.autoSave": "onFocusChange",
+  "explorer.confirmDelete": false,
+  "git.autofetch": true,
 
   // Prettier
   "editor.defaultFormatter": "esbenp.prettier-vscode",
