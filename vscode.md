@@ -22,6 +22,7 @@ Install the following extensions:
 {
   "editor.formatOnSave": true,
   "files.autoSave": "onFocusChange",
+  "workbench.colorTheme": "Light 2026",
   "explorer.confirmDelete": false,
   "git.autofetch": true,
 
@@ -31,7 +32,7 @@ Install the following extensions:
     "editor.defaultFormatter": "esbenp.prettier-vscode",
   },
 
-  // ESLint
+  //ESLint
   "editor.codeActionsOnSave": {
     "source.fixAll.eslint": "explicit",
   },
