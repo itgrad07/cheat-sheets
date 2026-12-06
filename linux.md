@@ -10,6 +10,10 @@ sudo apt update
 sudo apt upgrade
 ```
 
+```
+sudo apt autoremove
+```
+
 Install Google Chrome:
 
 ```
@@ -40,6 +44,12 @@ sudo apt update; sudo apt install git
 
 ```
 git -v
+```
+
+Install `nvm` for handling different node versions via the official [install and update script](https://github.com/nvm-sh/nvm#install--update-script). Then install the stable version of node:
+
+```
+nvm install stable
 ```
 
 Install `.deb` packages via dpkg (VS Code):

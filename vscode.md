@@ -2,10 +2,9 @@
 
 ## Shortcuts
 
-| Command  | Description                     |
-| :------- | :------------------------------ |
-| Ctrl + J | opens new Terminal              |
-| Ctrl + J | stash tracked + untracked files |
+| Command  | Description        |
+| :------- | :----------------- |
+| Ctrl + J | opens new Terminal |
 
 ## Settings
 
