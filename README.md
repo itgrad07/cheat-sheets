@@ -2,6 +2,8 @@
 
 - [Linux](./linux.md)
 
+- [Windows](./windows.md)
+
 - [Git](./git.md)
 
 - [Npm, Yarn, CRA, Vite](./package-managers.md)

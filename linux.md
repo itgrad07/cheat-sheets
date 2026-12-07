@@ -72,6 +72,10 @@ sudo dpkg -i path-to-the-package.deb
 | hostnamectl    | system summary, including OS version |
 | passwd         | change system password               |
 
+## Useful software
+
+To read `.epub` files Calibre / Foliate / FBReader
+
 ## Other
 
 Backgrounds located in `/usr/share/backgrounds`
