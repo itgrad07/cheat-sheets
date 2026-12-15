@@ -2,9 +2,12 @@
 
 ## Shortcuts
 
-| Command  | Description        |
-| :------- | :----------------- |
-| Ctrl + J | opens new Terminal |
+| Command          | Description        |
+| :--------------- | :----------------- |
+| Ctrl + J         | opens new Terminal |
+| Ctrl + Shift + P | command pallete    |
+
+Add snippets: open command pallete, type `snippets`.
 
 ## Settings
 
@@ -31,7 +34,7 @@ Install the following extensions:
     "editor.defaultFormatter": "esbenp.prettier-vscode",
   },
 
-  //ESLint
+  // ESLint
   "editor.codeActionsOnSave": {
     "source.fixAll.eslint": "explicit",
   },
