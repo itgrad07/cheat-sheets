@@ -35,6 +35,7 @@ Two different ways to compare branches: `git diff` (compares real changes) and `
 | Command                   | Description          |
 | :------------------------ | :------------------- |
 | git branch                | show local branches  |
+| git branch -m <new-name>  | rename local branch  |
 | git branch -D branch      | delete local branch  |
 | git push origin -d branch | delete remote branch |
 
