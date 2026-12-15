@@ -24,9 +24,9 @@ Install the following extensions:
 {
   "editor.formatOnSave": true,
   "files.autoSave": "onFocusChange",
-  "workbench.colorTheme": "Light 2026",
   "explorer.confirmDelete": false,
   "git.autofetch": true,
+  "git.enableSmartCommit": true,
 
   // Prettier
   "editor.defaultFormatter": "esbenp.prettier-vscode",
