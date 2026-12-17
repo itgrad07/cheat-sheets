@@ -17,6 +17,7 @@ Install the following extensions:
 - ESLint
 - Live Server
 - Thunder Client
+- [Cline](https://marketplace.visualstudio.com/items?itemName=saoudrizwan.claude-dev)
 
 `settings.json` file:
 
